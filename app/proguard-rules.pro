@@ -1,0 +1,3 @@
+-keep class com.rural.gramavaxi.data.** { *; }
+-keep class androidx.work.** { *; }
+-keepattributes *Annotation*
